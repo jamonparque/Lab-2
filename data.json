@@ -1,0 +1,9 @@
+{
+  "chart_title": "Study Minutes by Topic",
+  "data_points": [
+    { "label": "CS 1301", "value": 45 },
+    { "label": "MATH 1554", "value": 30 },
+    { "label": "ENGL 1101", "value": 25 },
+    { "label": "ISyE reading", "value": 40 }
+  ]
+}
